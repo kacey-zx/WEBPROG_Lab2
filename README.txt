@@ -58,7 +58,7 @@ and visual materials during website development:
 
 - https://www.facebook.com/NUFairviewSDA
 
-- - https://www.facebook.com/NUFairviewTheWatchdog
+- https://www.facebook.com/NUFairviewTheWatchdog
 
 Note: Add the original source URLs of the photographs
 used in the assets folder, including campus.jpg,
